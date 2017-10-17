@@ -1,0 +1,1 @@
+![BeyondVisit](http://www.beyondvisit.com/wp-content/themes/beyondvisit-theme/img/logo_black.png)
